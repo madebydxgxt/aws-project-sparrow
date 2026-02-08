@@ -1,4 +1,4 @@
-# FREE AWS Cloud Project Bootcamp
+#AWS Cloud Project 
 
 - Application: Cruddur
 - Cohort: 2023-A1
